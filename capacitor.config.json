@@ -1,0 +1,15 @@
+{
+  "appId": "com.monitoramentoveicular.app",
+  "appName": "Monitoramento Veicular Inteligente",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "buildOptions": {
+      "keystorePath": "",
+      "keystoreAlias": ""
+    }
+  }
+}
